@@ -1,23 +1,23 @@
-﻿File,Description,Source/Status
-README.md,Repository file,Supporting/source metadata
-vosviewer/figure_10_subject_category_network/subject_category_nodes.csv,Repository file,Generated from revised manuscript and available source metadata
-vosviewer/figure_10_subject_category_network/subject_category_edges.csv,Repository file,Generated from revised manuscript and available source metadata
-vosviewer/figure_10_subject_category_network/figure_10_network.txt,Repository file,Generated from revised manuscript and available source metadata
-vosviewer/figure_10_subject_category_network/figure_10_map.txt,Repository file,Generated from revised manuscript and available source metadata
-vosviewer/figure_9_coauthorship_network/coauthorship_edges.csv,Repository file,Generated from revised manuscript and available source metadata
-vosviewer/figure_9_coauthorship_network/coauthorship_nodes.csv,Repository file,Generated from revised manuscript and available source metadata
-vosviewer/figure_9_coauthorship_network/figure_9_network.txt,Repository file,Generated from revised manuscript and available source metadata
-vosviewer/figure_9_coauthorship_network/figure_9_map.txt,Repository file,Generated from revised manuscript and available source metadata
-source_metadata/raw_affiliations_68_papers.txt,Repository file,Supporting/source metadata
-source_metadata/Myeeeeeeeibrary.ris,Repository file,Supporting/source metadata
-source_metadata/matching_report.json,Repository file,Supporting/source metadata
-supplementary/data_provenance_and_dictionary.md,Repository file,Supporting/source metadata
-supplementary/data_provenance_and_reconstruction_notes.md,Repository file,Supporting/source metadata
-data/04_country_counts_Figure_6.csv,Repository file,Generated from revised manuscript and available source metadata
-data/08_subject_category_counts_Figure_10.csv,Repository file,Generated from revised manuscript and available source metadata
-data/06_author_counts_Figure_8.csv,Repository file,Generated from revised manuscript and available source metadata
-data/07_subject_category_data_Figure_10.csv,Repository file,Generated from revised manuscript and available source metadata
-data/02_extracted_metadata_and_classifications.csv,Repository file,Generated from revised manuscript and available source metadata
-data/01_final_68_paper_dataset.csv,Repository file,Generated from revised manuscript and available source metadata
-data/03_reproducibility_assessment_Table_A3.csv,Repository file,Generated from revised manuscript and available source metadata
-data/05_institution_counts_Figure_7.csv,Repository file,Generated from revised manuscript and available source metadata
+File,Description,Source/Status
+README.md,Repository overview and methodology,Updated for Figure 10 regeneration
+data/01_final_68_paper_dataset.csv,Final 68-paper corpus,Paper-level corpus
+data/02_extracted_metadata_and_classifications.csv,Extracted metadata and classifications,Paper-level metadata
+data/03_reproducibility_assessment_Table_A3.csv,Appendix A3 assessment data,Assessment data
+data/06_author_counts_Figure_8.csv,Author publication frequencies,Derived from 68-paper corpus
+data/07_subject_category_data_Figure_10.csv,Paper-to-arXiv-class associations,Matched metadata; available for 38 papers
+data/08_subject_category_counts_Figure_10.csv,All available arXiv-class frequency counts,Derived from paper-to-class associations
+data/Figure_10_threshold2_nodes.csv,Figure 10 retained nodes,Recomputed using occurrence threshold >=2
+data/Figure_10_threshold2_edges.csv,Figure 10 co-occurrence links,Recomputed from distinct shared paper IDs
+data/Figure_10_caption.txt,Corrected Figure 10 caption,Updated
+data/Figure_10_regeneration_notes.md,Figure 10 regeneration method and limitations,Updated
+vosviewer/figure_10_subject_category_network/subject_category_nodes.csv,Unfiltered subject-category nodes,Source network data retained for audit
+vosviewer/figure_10_subject_category_network/subject_category_edges.csv,Unfiltered subject-category edges,Source network data retained for audit
+vosviewer/figure_10_subject_category_network/figure_10_network.txt,Unfiltered network edge list,Source network data retained for audit
+vosviewer/figure_10_subject_category_network/figure_10_map.txt,Unfiltered network map,Source network data retained for audit
+vosviewer/figure_9_coauthorship_network/coauthorship_nodes.csv,Co-authorship nodes,Source network data
+vosviewer/figure_9_coauthorship_network/coauthorship_edges.csv,Co-authorship edges,Source network data
+source_metadata/raw_affiliations_68_papers.txt,Raw affiliations from 68 papers,Supporting source metadata
+source_metadata/Myeeeeeeeibrary.ris,Bibliographic metadata export,Supporting source metadata
+source_metadata/matching_report.json,Metadata matching report,Supporting source metadata
+supplementary/data_provenance_and_dictionary.md,Supplementary data dictionary,Repository documentation
+supplementary/data_provenance_and_reconstruction_notes.md,Original provenance notes,Historical provenance record
