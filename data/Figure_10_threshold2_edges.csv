@@ -1,0 +1,20 @@
+Source_ID,Source_arXiv_Code,Source_Label,Target_ID,Target_arXiv_Code,Target_Label,Cooccurrence_Count
+2,cs.LG,Computer Science - Machine Learning,1,quant-ph,Quantum Physics,31
+4,cs.AI,Computer Science - Artificial Intelligence,1,quant-ph,Quantum Physics,7
+1,quant-ph,Quantum Physics,3,stat.ML,Statistics - Machine Learning,7
+4,cs.AI,Computer Science - Artificial Intelligence,2,cs.LG,Computer Science - Machine Learning,6
+2,cs.LG,Computer Science - Machine Learning,3,stat.ML,Statistics - Machine Learning,6
+5,cs.ET,Computer Science - Emerging Technologies,1,quant-ph,Quantum Physics,3
+2,cs.LG,Computer Science - Machine Learning,7,physics.comp-ph,Physics - Computational Physics,3
+6,cs.NE,Computer Science - Neural and Evolutionary Computing,1,quant-ph,Quantum Physics,3
+7,physics.comp-ph,Physics - Computational Physics,1,quant-ph,Quantum Physics,3
+4,cs.AI,Computer Science - Artificial Intelligence,3,stat.ML,Statistics - Machine Learning,2
+2,cs.LG,Computer Science - Machine Learning,8,math.OC,Mathematics - Optimization and Control,2
+8,math.OC,Mathematics - Optimization and Control,1,quant-ph,Quantum Physics,2
+4,cs.AI,Computer Science - Artificial Intelligence,5,cs.ET,Computer Science - Emerging Technologies,1
+4,cs.AI,Computer Science - Artificial Intelligence,8,math.OC,Mathematics - Optimization and Control,1
+4,cs.AI,Computer Science - Artificial Intelligence,7,physics.comp-ph,Physics - Computational Physics,1
+5,cs.ET,Computer Science - Emerging Technologies,2,cs.LG,Computer Science - Machine Learning,1
+5,cs.ET,Computer Science - Emerging Technologies,6,cs.NE,Computer Science - Neural and Evolutionary Computing,1
+5,cs.ET,Computer Science - Emerging Technologies,7,physics.comp-ph,Physics - Computational Physics,1
+8,math.OC,Mathematics - Optimization and Control,7,physics.comp-ph,Physics - Computational Physics,1
