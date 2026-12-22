@@ -41,3 +41,5 @@ generated/arxiv_class_counts_62.csv,arXiv subject-class frequencies,Derived from
 generated/arxiv_cooccurrence_nodes_62.csv,Figure 10 subject-class nodes,Minimum node occurrence threshold of two papers
 generated/arxiv_cooccurrence_edges_62.csv,Figure 10 subject-class links,Minimum edge weight threshold of two shared papers
 generated/reproduction_summary.md,Summary of regenerated 62-study calculations,Reports counts, thresholds, and known audit limitations
+data/20_institution_audit_Figure_7_62.csv,Paper-ID audit for the 13 institutions shown in Figure 7,Counts and final/original paper IDs after the six eligibility exclusions
+generated/institution_counts_figure7_62.csv,Recalculated Figure 7 institution frequencies,Derived from data/20_institution_audit_Figure_7_62.csv; threshold of at least three eligible papers
