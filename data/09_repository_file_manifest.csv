@@ -23,3 +23,8 @@ supplementary/data_provenance_and_dictionary.md,Supplementary data dictionary,Re
 supplementary/data_provenance_and_reconstruction_notes.md,Original provenance notes,Historical provenance record
 data/16_final_62_qml_corpus.csv,Final 62-study corpus with original screening IDs; final method-family and task-domain classifications; original metadata; and six repository-readiness assessment fields.
 data/17_screening_decision_log_68.csv,Record-by-record inclusion/exclusion decision log for all 68 initial candidates, including six scope-based exclusions and rationale.
+data/16_final_62_qml_corpus.csv,Authoritative final 62-study corpus,Final analytical dataset for revised manuscript
+data/17_screening_decision_log_68.csv,Record-level screening decisions,68 later-stage candidates: 62 included and six excluded
+data/18_paper_country_audit_62.csv,Paper-level country affiliation crosswalk,Normalized affiliations for 62 included studies
+data/19_country_counts_Figure_6_62.csv,Country frequencies for Figure 6,Recalculated from the final paper-country crosswalk
+scripts/reproduce_analysis.py,Reproduction script,Regenerates descriptive summaries and network source data from the final 62-study corpus
