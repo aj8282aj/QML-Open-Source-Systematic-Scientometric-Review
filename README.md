@@ -1,56 +1,45 @@
-# Supporting Data — Open-Source Quantum Machine Learning Algorithms: A Systematic and Scientometric Review
+# Supporting Data and Reproduction Files
 
-This repository contains supporting data and analysis files for the manuscript. The original source extraction contained 68 candidate studies indexed through Papers with Code; after task-based eligibility reassessment, the revised manuscript's final analytical corpus contains 62 eligible studies.
+This repository supports the manuscript *Open-Source Quantum Machine Learning Algorithms: A Systematic and Scientometric Review*.
 
-## Contents
+## Authoritative dataset for the revised manuscript
 
-### `data/`
-- `01_final_68_paper_dataset.csv` — preserved historical 68-record candidate extraction; it is not the final 62-study analytical corpus used in the revised manuscript.
-- `02_extracted_metadata_and_classifications.csv` — extracted metadata, repository information, and assessment fields.
-- `03_reproducibility_assessment_Table_A3.csv` — paper-level repository assessment data.
-- `06_author_counts_Figure_8.csv` — author publication frequencies.
-- `07_subject_category_data_Figure_10.csv` — paper-to-arXiv-subject-class associations.
-- `08_subject_category_counts_Figure_10.csv` — frequency summary for the available arXiv subject classes.
-- `Figure_10_threshold2_nodes.csv` — the eight Figure 10 nodes retained at the minimum occurrence threshold of two.
-- `Figure_10_threshold2_edges.csv` — the 19 nonzero co-occurrence links among the retained nodes, with their calculated strengths.
-- `Figure_10_caption.txt` — the corrected Figure 10 caption.
-- `Figure_10_regeneration_notes.md` — source, thresholds, calculations, coverage, and limitations for the regenerated Figure 10.
-- `09_repository_file_manifest.csv` — repository file inventory.
-- Other CSV and figure files provide the country/institution analyses, summary tables, PRISMA counts, and arXiv class-code mapping.
+The revised analytical corpus contains **62 eligible studies**. Use the following files as the source of truth for the current manuscript:
 
-### `vosviewer/`
-Network nodes, edges, and map/network text files for Figures 9 and 10. The Figure 10 source files are derived from the available matched metadata; they are not the original VOSviewer project file.
+- `data/16_final_62_qml_corpus.csv` — final paper-level dataset, including original screening IDs, primary method-family and learning-task/domain classifications, original metadata fields, and repository-readiness assessments.
+- `data/17_screening_decision_log_68.csv` — record-level decisions and rationales for all 68 candidates that reached the later screening stage (62 included and six excluded).
+- `data/18_paper_country_audit_62.csv` — normalized paper-level country affiliations for the 62 included studies.
+- `data/19_country_counts_Figure_6_62.csv` — recalculated country-frequency data for Figure 6.
+- `scripts/reproduce_analysis.py` — standard-library Python script for regenerating key descriptive tables, readiness calculations, and network source files from the final corpus.
 
-### `source_metadata/`
-RIS bibliographic metadata, raw affiliation text for the 68 papers, and the metadata-matching report.
+The original 68-record extraction files, including `data/01_final_68_paper_dataset.csv`, `data/02_extracted_metadata_and_classifications.csv`, and `data/03_reproducibility_assessment_Table_A3.csv`, are retained as historical source material. They are **not** the final 62-study analytical dataset and should not be used directly to reproduce the revised manuscript's final counts.
 
-### `supplementary/`
-Data provenance, reconstruction notes, and data dictionary.
+## Reproducing the calculations
 
-## Key methodological definitions
+From the repository root, run:
 
-Country and institution frequencies use the reviewed paper as the unit of analysis. Each country or institution is counted once per paper when it appears in at least one author affiliation.
+```bash
+python scripts/reproduce_analysis.py
+```
 
-The co-authorship analysis uses authors as the unit of analysis and counts co-authorship relationships across the reviewed publications.
+The script uses only the Python standard library and writes derived CSV files and a summary to `generated/`. These outputs include annual publication counts, primary method-family counts, normalized framework counts, primary learning-domain counts, repository-readiness scores and distributions, country counts, author publication counts, co-authorship nodes and edges, and arXiv subject-class nodes and co-occurrence edges.
 
-The Figure 10 subject-category analysis uses arXiv subject classes, not Scopus ASJC categories. Subject-class data are available for 38 of the 68 reviewed papers. A class is retained in Figure 10 when it occurs in at least two distinct papers. An edge connects two retained classes when at least one paper is associated with both; its weight is the number of distinct papers sharing that pair of classes.
+The script checks that the repository-readiness labels recalculated from the four core dimensions agree with the stored labels for all 62 studies. The numerical mapping is High = 2, Moderate = 1, and Low = 0. The mean of the four dimension scores is classified as High when it is at least 1.50, Moderate when it is greater than 0.50 and less than 1.50, and Low when it is at most 0.50. Benchmark reporting is a separate Yes/No indicator and is not included in this composite score.
 
-## Figure 10 regeneration and provenance
+For the arXiv subject-category network, a node is retained when its category occurs in at least two distinct papers; an edge is retained when the pair of categories co-occurs in at least two distinct papers. The analysis uses arXiv classes, not Scopus ASJC categories. The filtered 62-study dataset contains arXiv class metadata for 33 studies.
 
-Figure 10 was regenerated from the deposited paper-to-class associations in `data/07_subject_category_data_Figure_10.csv`. The process retains eight classes meeting the occurrence threshold of two and includes 19 pairs with nonzero co-occurrence support. The exact nodes and edges are provided in the two thresholded CSV files listed above.
+## Scope of reproducibility
 
-The original VOSviewer project file was unavailable. Consequently, the network data were recalculated from the deposited records, while the displayed layout, colors, and node positions were recreated for presentation. They are not claimed to be recovered original VOSviewer coordinates or clusters.
+The deposited paper-level dataset supports direct checking of the 62 study classifications and regeneration of the script outputs described above. Figure 6 can be recalculated from the normalized paper-country audit. The current archive does not yet contain a normalized paper-by-institution crosswalk; consequently, Figure 7 cannot currently be fully regenerated from a machine-readable institution-level audit file using the script. Raw affiliation text is retained as supporting source material, but is not a substitute for a normalized crosswalk.
 
-## Copyright
+The initial search export containing the 142 records, the 46 record-level exclusions at title-and-abstract screening, and the 18 duplicate records were not retained. The public screening log therefore provides a complete decision trail for the 68 records that reached the later screening stage, but it does not reconstruct the complete initial search and first-screen stages.
 
-The repository contains derived data and analysis materials rather than copies of copyrighted research-paper PDFs. Redistribution of source publications should only occur where permitted.
+This repository does not claim that every QML implementation was executed or that any model's published experimental results were independently reproduced. The repository-readiness labels describe the observable state of code documentation and supporting materials.
 
+## Historical and supplementary files
 
-## Final task-screened corpus for the revised manuscript
+Other files in `data/`, `source_metadata/`, `supplementary/`, and `vosviewer/` include source metadata, historical 68-record extraction materials, and previous network files. Where such files are based on the earlier 68-record corpus, they are retained for provenance and are not authoritative for the revised 62-study analysis.
 
-The original 68-record extraction files (including `data/01_final_68_paper_dataset.csv` and `data/02_extracted_metadata_and_classifications.csv`) are preserved as the historical source extraction. Following the task-based eligibility reassessment described in the revised manuscript, the final analytical corpus contains **62 eligible studies**. For the revised manuscript, use these two additional files as the authoritative corpus and eligibility record:
+## Repository
 
-- `data/16_final_62_qml_corpus.csv`: filtered 62-study dataset. It preserves each original screening ID, adds a sequential final-corpus ID, supplies the revised primary method-family and learning-task/domain classifications, retains original source metadata, and includes the six repository-readiness assessment fields.
-- `data/17_screening_decision_log_68.csv`: record-level decisions and rationales for all 68 initial candidates (62 included; six excluded).
-
-The six exclusions are original screening IDs **2, 22, 42, 50, 52, and 60**. The original source files have not been overwritten, so the provenance of the initial 68 records remains available. The final corpus file and decision log should be used together when reproducing the revised manuscript's screening and classification decisions.
+https://github.com/aj8282aj/QML-Open-Source-Systematic-Scientometric-Review
