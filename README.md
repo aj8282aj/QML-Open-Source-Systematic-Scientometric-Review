@@ -50,7 +50,7 @@ The repository contains derived data and analysis materials rather than copies o
 
 The original 68-record extraction files (including `data/01_final_68_paper_dataset.csv` and `data/02_extracted_metadata_and_classifications.csv`) are preserved as the historical source extraction. Following the task-based eligibility reassessment described in the revised manuscript, the final analytical corpus contains **62 eligible studies**. For the revised manuscript, use these two additional files as the authoritative corpus and eligibility record:
 
-- `data/16_final_62_qml_corpus.csv`: filtered 62-study dataset. It preserves each original screening ID, adds a sequential final-corpus ID, and supplies the revised primary method-family and learning-task/domain classifications. Original metadata classifications are retained in fields explicitly labelled as original metadata.
+- `data/16_final_62_qml_corpus.csv`: filtered 62-study dataset. It preserves each original screening ID, adds a sequential final-corpus ID, supplies the revised primary method-family and learning-task/domain classifications, retains original source metadata, and includes the six repository-readiness assessment fields.
 - `data/17_screening_decision_log_68.csv`: record-level decisions and rationales for all 68 initial candidates (62 included; six excluded).
 
 The six exclusions are original screening IDs **2, 22, 42, 50, 52, and 60**. The original source files have not been overwritten, so the provenance of the initial 68 records remains available. The final corpus file and decision log should be used together when reproducing the revised manuscript's screening and classification decisions.
