@@ -21,3 +21,5 @@ source_metadata/Myeeeeeeeibrary.ris,Bibliographic metadata export,Supporting sou
 source_metadata/matching_report.json,Metadata matching report,Supporting source metadata
 supplementary/data_provenance_and_dictionary.md,Supplementary data dictionary,Repository documentation
 supplementary/data_provenance_and_reconstruction_notes.md,Original provenance notes,Historical provenance record
+16_final_62_qml_corpus.csv,Final task-screened corpus of 62 eligible QML studies; preserves original screening IDs and includes final method-family and task-domain classifications.
+17_screening_decision_log_68.csv,Record-by-record inclusion/exclusion decision log for all 68 initial candidates, including six scope-based exclusions and rationale.
