@@ -218,7 +218,21 @@ def main() -> None:
         for country in countries:
             country_paper_sets.setdefault(country, set()).add(paper_id)
     country_counts = Counter({c: len(papers) for c, papers in country_paper_sets.items()})
-    write_counts(OUT / "country_counts_figure6_62.csv", "Country", country_counts)
+    country_count_rows = [
+        {
+            "Country": country,
+            "Number_of_Studies": count,
+            "Percentage": f"{100 * count / len(studies):.1f}",
+        }
+        for country, count in sorted(
+            country_counts.items(), key=lambda x: (-x[1], x[0])
+        )
+    ]
+    write_csv(
+        OUT / "country_counts_figure6_62.csv",
+        ["Country", "Number_of_Studies", "Percentage"],
+        country_count_rows,
+    )
     country_long = [
         {"Country": country, "Original_Screening_ID": paper_id}
         for country in sorted(country_paper_sets)
