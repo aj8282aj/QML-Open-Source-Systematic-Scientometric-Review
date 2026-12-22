@@ -36,7 +36,7 @@ The script `scripts/reproduce_analysis.py` is the documented regeneration proced
 
 ## Scope of reproducibility
 
-The deposited paper-level dataset supports direct checking of the 62 study classifications and regeneration of the script outputs described above. Figure 6 can be recalculated from the normalized paper-country audit. The current archive does not yet contain a normalized paper-by-institution crosswalk; consequently, Figure 7 cannot currently be fully regenerated from a machine-readable institution-level audit file using the script. Raw affiliation text is retained as supporting source material, but is not a substitute for a normalized crosswalk.
+The deposited paper-level dataset supports direct checking of the 62 study classifications and regeneration of the script outputs described above. Figure 6 can be recalculated from the normalized paper-country audit. Figure 7 is regenerated from `data/20_institution_audit_Figure_7_62.csv`, which records the final-corpus paper IDs contributing to each of the 13 institutions displayed (the threshold is at least three eligible papers). This audit is complete for the bars shown in Figure 7, but it does not enumerate every institution occurring in only one or two papers. Raw affiliation text is retained as supporting source material.
 
 The initial search export containing the 142 records, the 46 record-level exclusions at title-and-abstract screening, and the 18 duplicate records were not retained. The public screening log therefore provides a complete decision trail for the 68 records that reached the later screening stage, but it does not reconstruct the complete initial search and first-screen stages.
 
