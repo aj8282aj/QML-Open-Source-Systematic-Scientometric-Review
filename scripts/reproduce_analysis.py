@@ -6,8 +6,8 @@ Run from the repository root:
 
 The script uses only the Python standard library. It does not execute quantum
 models or reproduce model-training results. It regenerates descriptive counts,
-readiness labels, and paper-level network edge lists. Figure 7 requires a
-normalized paper-by-institution crosswalk that is not yet included in this archive.
+readiness labels, paper-level network edge lists, and the Figure 7 counts for the
+13 institutions shown, using their deposited paper-ID audit.
 """
 from __future__ import annotations
 
@@ -21,6 +21,7 @@ DATA = ROOT / "data"
 OUT = ROOT / "generated"
 CORPUS_PATH = DATA / "16_final_62_qml_corpus.csv"
 COUNTRY_AUDIT_PATH = DATA / "18_paper_country_audit_62.csv"
+INSTITUTION_AUDIT_PATH = DATA / "20_institution_audit_Figure_7_62.csv"
 
 EXCLUDED_SCREENING_IDS = {2, 22, 42, 50, 52, 60}
 READINESS_SCORE = {"High": 2, "Moderate": 1, "Low": 0}
@@ -240,6 +241,47 @@ def main() -> None:
     ]
     write_csv(OUT / "paper_country_long_62.csv", ["Country", "Original_Screening_ID"], country_long)
 
+    # Figure 7: reproduce the leading-institution bars from the deposited
+    # paper-ID audit. The file covers the 13 institutions displayed (>=3
+    # eligible papers); it is not a full inventory of every institution
+    # occurring only once or twice in the corpus.
+    institution_audit = read_csv(INSTITUTION_AUDIT_PATH)
+    if len(institution_audit) != 13:
+        raise ValueError(f"Expected 13 displayed institutions, found {len(institution_audit)}")
+    institution_rows = []
+    for r in institution_audit:
+        final_ids = sorted(
+            set(x.strip() for x in r["Final_Corpus_IDs"].split(";") if x.strip()),
+            key=int,
+        )
+        original_ids = sorted(
+            set(x.strip() for x in r["Original_Screening_IDs"].split(";") if x.strip()),
+            key=int,
+        )
+        count = int(r["Number_of_Eligible_Papers"])
+        if len(final_ids) != count or len(original_ids) != count:
+            raise ValueError(f"Institution paper-ID count mismatch for {r['Institution']}")
+        if count < 3:
+            raise ValueError(f"Institution {r['Institution']} is below the Figure 7 threshold")
+        institution_rows.append({
+            "Institution": r["Institution"],
+            "Number_of_Eligible_Papers": count,
+            "Percentage_of_62_Studies": f"{100 * count / len(studies):.1f}",
+            "Final_Corpus_IDs": "; ".join(final_ids),
+            "Original_Screening_IDs": "; ".join(original_ids),
+        })
+    institution_rows.sort(
+        key=lambda r: (-r["Number_of_Eligible_Papers"], r["Institution"])
+    )
+    write_csv(
+        OUT / "institution_counts_figure7_62.csv",
+        [
+            "Institution", "Number_of_Eligible_Papers", "Percentage_of_62_Studies",
+            "Final_Corpus_IDs", "Original_Screening_IDs",
+        ],
+        institution_rows,
+    )
+
     # Figure 8/9: author counts and co-authorship edge weights from the paper-level
     # Authors field. Nodes are restricted to authors with at least two papers.
     author_papers: dict[str, set[str]] = {}
@@ -318,6 +360,7 @@ def main() -> None:
         f"- Included studies: {len(studies)}",
         f"- Publication years: {dict(sorted(years.items()))}",
         f"- Country occurrences: {sum(country_counts.values())} across {len(country_counts)} countries",
+        f"- Figure 7 institutions displayed: {len(institution_rows)} (paper-level threshold: at least three eligible studies)",
         f"- Authors with at least two papers: {len(author_nodes)}",
         f"- Co-authorship links among retained authors: {len(author_edges)}",
         f"- Papers with arXiv class metadata: {sum(bool(category_list(r)) for r in studies)}",
@@ -328,7 +371,7 @@ def main() -> None:
         "",
         "This script regenerates frequency tables, composite repository-readiness scores, and network nodes/edges.",
         "It does not execute the QML implementations or independently reproduce experimental results.",
-        "Figure 7 requires a normalized paper-by-institution crosswalk, which is not part of the current archive.",
+        "Figure 7 is regenerated from the paper-ID audit for the 13 institutions displayed; the audit does not enumerate all institutions represented in only one or two papers.",
         "The original 142-record retrieval export and record-level 46 title/abstract exclusions are also unavailable.",
     ]
     (OUT / "reproduction_summary.md").write_text("\n".join(summary) + "\n", encoding="utf-8")
