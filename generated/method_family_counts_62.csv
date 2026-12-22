@@ -1,0 +1,9 @@
+Primary_Method_Family,Number_of_Studies,Percentage
+Variational neural / hybrid models,20,32.3
+"QML software, theory & evaluation methods",14,22.6
+"Quantum kernel, feature-map & distance methods",10,16.1
+"Quantum-state, process, protocol & model-training methods",8,12.9
+Quantum reinforcement learning,4,6.5
+Quantum generative models,3,4.8
+Unsupervised learning & clustering,2,3.2
+Quantum annealing and adiabatic learning,1,1.6
