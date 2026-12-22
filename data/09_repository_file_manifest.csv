@@ -1,6 +1,6 @@
 File,Description,Source/Status
 README.md,Repository overview and methodology,Updated for Figure 10 regeneration
-data/01_final_68_paper_dataset.csv,Final 68-paper corpus,Paper-level corpus
+data/01_final_68_paper_dataset.csv,Historical 68-record candidate extraction retained for provenance; not the final analytical corpus after task-based eligibility reassessment.
 data/02_extracted_metadata_and_classifications.csv,Extracted metadata and classifications,Paper-level metadata
 data/03_reproducibility_assessment_Table_A3.csv,Appendix A3 assessment data,Assessment data
 data/06_author_counts_Figure_8.csv,Author publication frequencies,Derived from 68-paper corpus
