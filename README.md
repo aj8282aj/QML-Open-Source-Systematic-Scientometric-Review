@@ -28,6 +28,12 @@ The script checks that the repository-readiness labels recalculated from the fou
 
 For the arXiv subject-category network, a node is retained when its category occurs in at least two distinct papers; an edge is retained when the pair of categories co-occurs in at least two distinct papers. The analysis uses arXiv classes, not Scopus ASJC categories. The filtered 62-study dataset contains arXiv class metadata for 33 studies.
 
+## Committed derived outputs
+
+The derived CSV snapshots are also committed under `generated/` so that readers can inspect the calculations directly without first running the script. They include annual publication counts; method-family, framework, and learning-domain summaries; paper-level repository-readiness scores and totals; country counts and a long paper-country crosswalk; author frequencies; co-authorship nodes and edges; arXiv subject-class frequencies; arXiv co-occurrence nodes and edges; and a reproduction summary.
+
+The script `scripts/reproduce_analysis.py` is the documented regeneration procedure for these outputs. The committed files are calculation outputs, not additional independent observations; their provenance remains the two paper-level inputs identified above.
+
 ## Scope of reproducibility
 
 The deposited paper-level dataset supports direct checking of the 62 study classifications and regeneration of the script outputs described above. Figure 6 can be recalculated from the normalized paper-country audit. The current archive does not yet contain a normalized paper-by-institution crosswalk; consequently, Figure 7 cannot currently be fully regenerated from a machine-readable institution-level audit file using the script. Raw affiliation text is retained as supporting source material, but is not a substitute for a normalized crosswalk.
