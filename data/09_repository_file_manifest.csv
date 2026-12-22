@@ -26,3 +26,18 @@ data/17_screening_decision_log_68.csv,Record-level screening decisions,68 later-
 data/18_paper_country_audit_62.csv,Paper-level country affiliation crosswalk,Normalized affiliations for 62 included studies
 data/19_country_counts_Figure_6_62.csv,Country frequencies for Figure 6,Recalculated from the final paper-country crosswalk
 scripts/reproduce_analysis.py,Reproduction script,Regenerates descriptive summaries and network source data from the final 62-study corpus
+generated/year_counts_62.csv,Annual publication counts, final 62-study corpus,Derived paper-level frequency table
+generated/method_family_counts_62.csv,Primary method-family counts, final 62-study corpus,Derived from data/16_final_62_qml_corpus.csv
+generated/framework_counts_62.csv,Normalized implementation-framework counts,Derived using the repository framework normalization rule
+generated/learning_domain_counts_62.csv,Primary learning-domain counts,Derived from data/16_final_62_qml_corpus.csv
+generated/repository_readiness_scores_62.csv,Per-study readiness score and benchmark indicator,Four-dimension score recalculated for all 62 studies
+generated/repository_readiness_summary_62.csv,Readiness-dimension and benchmark totals,Derived paper-level frequency table
+generated/country_counts_figure6_62.csv,Country counts and percentages for Figure 6,Derived from the final normalized country crosswalk
+generated/paper_country_long_62.csv,Long-form paper-country affiliation crosswalk,One row per country-paper occurrence
+generated/author_counts_62.csv,Author publication frequencies,Derived from the Authors field in the final corpus
+generated/coauthorship_nodes_62.csv,Co-authorship network nodes,Authors retained at a minimum of two papers
+generated/coauthorship_edges_62.csv,Co-authorship network edges,Edge weight is the number of shared papers
+generated/arxiv_class_counts_62.csv,arXiv subject-class frequencies,Derived from arXiv_Categories in the final corpus
+generated/arxiv_cooccurrence_nodes_62.csv,Figure 10 subject-class nodes,Minimum node occurrence threshold of two papers
+generated/arxiv_cooccurrence_edges_62.csv,Figure 10 subject-class links,Minimum edge weight threshold of two shared papers
+generated/reproduction_summary.md,Summary of regenerated 62-study calculations,Reports counts, thresholds, and known audit limitations
