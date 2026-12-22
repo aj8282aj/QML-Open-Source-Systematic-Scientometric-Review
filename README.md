@@ -1,11 +1,11 @@
 # Supporting Data — Open-Source Quantum Machine Learning Algorithms: A Systematic and Scientometric Review
 
-This repository contains supporting data and analysis files for the manuscript. The systematic-review corpus contains 68 studies indexed through Papers with Code.
+This repository contains supporting data and analysis files for the manuscript. The original source extraction contained 68 candidate studies indexed through Papers with Code; after task-based eligibility reassessment, the revised manuscript's final analytical corpus contains 62 eligible studies.
 
 ## Contents
 
 ### `data/`
-- `01_final_68_paper_dataset.csv` — paper-level corpus and manuscript classifications.
+- `01_final_68_paper_dataset.csv` — preserved historical 68-record candidate extraction; it is not the final 62-study analytical corpus used in the revised manuscript.
 - `02_extracted_metadata_and_classifications.csv` — extracted metadata, repository information, and assessment fields.
 - `03_reproducibility_assessment_Table_A3.csv` — paper-level repository assessment data.
 - `06_author_counts_Figure_8.csv` — author publication frequencies.
