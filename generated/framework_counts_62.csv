@@ -1,0 +1,10 @@
+Framework_Category,Number_of_Studies,Percentage
+Custom / study-specific implementation,40,64.5
+TensorFlow Quantum,7,11.3
+Multiple named frameworks,5,8.1
+PennyLane,4,6.5
+Qiskit,2,3.2
+Not specified,1,1.6
+PaddlePaddle,1,1.6
+Python,1,1.6
+Quantum Annealing Platform,1,1.6
