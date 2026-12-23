@@ -10,6 +10,7 @@ The revised analytical corpus contains **62 eligible studies**. Use the followin
 - `data/17_screening_decision_log_68.csv` — record-level decisions and rationales for all 68 candidates that reached the later screening stage (62 included and six excluded).
 - `data/18_paper_country_audit_62.csv` — normalized paper-level country affiliations for the 62 included studies.
 - `data/19_country_counts_Figure_6_62.csv` — recalculated country-frequency data for Figure 6.
+- `data/21_classification_crosswalk_62.csv` — one-row-per-study crosswalk linking original algorithm, framework, and application-domain metadata to the mutually exclusive classifications used in Tables 5–7.
 - `scripts/reproduce_analysis.py` — standard-library Python script for regenerating key descriptive tables, readiness calculations, and network source files from the final corpus.
 
 The original 68-record extraction files, including `data/01_final_68_paper_dataset.csv`, `data/02_extracted_metadata_and_classifications.csv`, and `data/03_reproducibility_assessment_Table_A3.csv`, are retained as historical source material. They are **not** the final 62-study analytical dataset and should not be used directly to reproduce the revised manuscript's final counts.
@@ -33,6 +34,12 @@ For the arXiv subject-category network, a node is retained when its category occ
 The derived CSV snapshots are also committed under `generated/` so that readers can inspect the calculations directly without first running the script. They include annual publication counts; method-family, framework, and learning-domain summaries; paper-level repository-readiness scores and totals; country counts and a long paper-country crosswalk; author frequencies; co-authorship nodes and edges; arXiv subject-class frequencies; arXiv co-occurrence nodes and edges; and a reproduction summary.
 
 The script `scripts/reproduce_analysis.py` is the documented regeneration procedure for these outputs. The committed files are calculation outputs, not additional independent observations; their provenance remains the two paper-level inputs identified above.
+
+## Classification audit for Tables 5–7
+
+`data/21_classification_crosswalk_62.csv` contains one row for each of the 62 included studies. It places the original algorithm, framework, and application-domain metadata fields beside the mutually exclusive primary method-family, normalized framework, and primary learning-task/domain labels used in Tables 5–7. The original application-domain metadata field is blank in 37 of the 62 records; Table 7 is therefore not calculated from that incomplete field. It is calculated from the separately coded `Primary_Learning_Task_or_Domain` field, which is populated for all 62 included studies. A blank original value remains blank in the crosswalk and is not represented as a source-reported domain.
+
+Each study contributes exactly once to each of the three distributions. For Table 5, the primary method/contribution category reflects the central methodological contribution; for Table 6, framework strings are normalized using the rules in `framework_bucket()`; for Table 7, the primary domain reflects the principal learning task demonstrated or evaluated. The reproduction script checks that each distribution and crosswalk contains exactly 62 study-level assignments.
 
 ## Scope of reproducibility
 
