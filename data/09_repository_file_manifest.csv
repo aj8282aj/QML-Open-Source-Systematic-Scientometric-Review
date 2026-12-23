@@ -1,8 +1,8 @@
 File,Description,Source/Status
-README.md,Repository overview and methodology,Updated for Figure 10 regeneration
-data/01_final_68_paper_dataset.csv,Historical 68-record candidate extraction retained for provenance; not the final analytical corpus after task-based eligibility reassessment.
-data/02_extracted_metadata_and_classifications.csv,Extracted metadata and classifications,Paper-level metadata
-data/03_reproducibility_assessment_Table_A3.csv,Appendix A3 assessment data,Assessment data
+README.md,Repository overview and methodology,Updated with the aligned 68-paper Appendix A3 readiness audit
+data/01_final_68_paper_dataset.csv,Main 68-paper review corpus with stable Paper_ID values,Identity source for Tables 2–4 and Appendix A3
+data/02_extracted_metadata_and_classifications.csv,Extracted metadata and classifications with repository-readiness fields,Assessment values aligned by Paper_ID to Appendix A3
+data/03_reproducibility_assessment_Table_A3.csv,Compatibility export of Appendix A3 assessment data,Corrected to main-paper ID sequence; uses Overall Repository Readiness
 data/06_author_counts_Figure_8.csv,Author publication frequencies,Derived from 68-paper corpus
 data/07_subject_category_data_Figure_10.csv,Paper-to-arXiv-class associations,Matched metadata; available for 38 papers
 data/08_subject_category_counts_Figure_10.csv,All available arXiv-class frequency counts,Derived from paper-to-class associations
@@ -43,3 +43,5 @@ generated/arxiv_cooccurrence_edges_62.csv,Figure 10 subject-class links,Minimum 
 generated/reproduction_summary.md,Summary of regenerated 62-study calculations,Reports counts, thresholds, and known audit limitations
 data/20_institution_audit_Figure_7_62.csv,Paper-ID audit for the 13 institutions shown in Figure 7,Counts and final/original paper IDs after the six eligibility exclusions
 generated/institution_counts_figure7_62.csv,Recalculated Figure 7 institution frequencies,Derived from data/20_institution_audit_Figure_7_62.csv; threshold of at least three eligible papers
+data/03_repository_readiness_assessment_68_aligned.csv,Authoritative 68-row repository-readiness audit for Appendix A3,Aligned by Paper_ID; includes four ordinal dimensions numeric scores total mean separate benchmark and derived category
+scripts/reproduce_table_A3_readiness.py,Validation and regeneration of Appendix A3 readiness scores,Recalculates the four-score mean and verifies unique IDs and aggregate counts
