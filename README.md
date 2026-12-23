@@ -51,3 +51,15 @@ The repository does not claim that every implementation was executed or that any
 ## Repository
 
 https://github.com/aj8282aj/QML-Open-Source-Systematic-Scientometric-Review
+
+## Repository-readiness audit (Appendix A, Table A3)
+
+The repository-readiness assessment is now aligned to the same 68-paper ID sequence used in the manuscript's Tables 2–4 and in the `Paper_ID` field of `data/01_final_68_paper_dataset.csv`. The paper ID is the join key; do not align these records by physical row position. In particular, ID 6 is Lockwood & Si (2020), ID 7 is Chakrabarti et al. (2019), ID 13 is Zlokapa et al. (2021), and ID 16 is Jerbi et al. (2021).
+
+- `data/03_repository_readiness_assessment_68_aligned.csv` is the authoritative 68-row audit for Appendix A, Table A3. It includes the four categorical assessments, numeric scores, total, arithmetic mean, separate benchmark indicator, and derived overall repository-readiness category.
+- `data/02_extracted_metadata_and_classifications.csv` contains the same assessment values merged by `Paper_ID`; its assessment columns and totals are aligned to the audit file.
+- `data/03_reproducibility_assessment_Table_A3.csv` is retained as a compatibility export, but now uses the same ID order and scores and the corrected label `Overall Repository Readiness`.
+- `scripts/reproduce_table_A3_readiness.py` validates the 68 unique IDs, recalculates the total and mean from the four dimensions, checks the reported overall category, and regenerates the verified audit file under `generated/`.
+
+For each of the four core dimensions, High = 2, Moderate = 1, and Low = 0. The total is the sum of the four dimension scores (0–8), and the unweighted mean is the total divided by four (0–2). High readiness is assigned for a mean ≥ 1.50 (total 6–8); Moderate for a mean > 0.50 and < 1.50 (total 3–5); and Low for a mean ≤ 0.50 (total 0–2). Benchmark reporting is a separate Yes/No field and is excluded from this calculation. The composite describes observable repository readiness; it is not a test of code execution or independent reproduction.
+
