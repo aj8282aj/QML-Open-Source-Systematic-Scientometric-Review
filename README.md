@@ -1,6 +1,6 @@
 # Supporting Data and Reproduction Files
 
-This repository supports the manuscript *Open-Source Quantum Machine Learning Algorithms: A Systematic and Scientometric Review*.
+This repository supports the manuscript *Open-Source Quantum Machine Learning and Adjacent Works: A Systematic and Scientometric Review*.
 
 ## Review corpus
 
