@@ -1,0 +1,11 @@
+﻿Category,Number_of_Papers,Percentage_of_68
+Classification & pattern recognition,28,41.2
+"QML theory, software, benchmarking & interpretability",12,17.6
+"Adjacent quantum optimization, state preparation & circuit design",5,7.4
+Generative modeling & quantum-data generation,5,7.4
+"Quantum-state, process & protocol learning",5,7.4
+Reinforcement learning & control,4,5.9
+"NLP, sequence & time-series tasks",3,4.4
+Optimization & ML-model training,3,4.4
+Unsupervised learning & clustering,2,2.9
+Quantum-inspired recommendation systems,1,1.5
