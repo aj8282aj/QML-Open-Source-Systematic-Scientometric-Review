@@ -1,0 +1,69 @@
+Paper_ID,First_Author_Year,Paper_Title,Documentation_Quality,Execution_Procedure_Availability,Dependency_Specification,Code_Usability,Benchmark_Reporting,Documentation_Score,Execution_Procedure_Score,Dependency_Specification_Score,Code_Usability_Score,Total_Score,Mean_Score,Overall_Repository_Readiness,Formula_Check
+1,Cao et al. (2017),Quantum Neuron: an elementary building block for machine learning on quantum computers,High,Moderate,Moderate,High,No,2,1,1,2,6,1.50,High,PASS
+2,Tang (2019),A quantum-inspired classical algorithm for recommendation systems,Low,Low,Low,Low,No,0,0,0,0,0,0.00,Low,PASS
+3,Bergholm et al. (2018),PennyLane: Automatic differentiation of hybrid quantum-classical computation,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+4,Kerenidis et al. (2019),q-means: A quantum algorithm for unsupervised machine learning,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+5,Chen et al. (2020),Variational Quantum Circuits for Deep Reinforcement Learning,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+6,Lockwood & Si (2020),reinforcement learning with quantum variational circuits,Moderate,Moderate,Moderate,Moderate,Yes,1,1,1,1,4,1.00,Moderate,PASS
+7,Chakrabarti et al. (2019),Quantum Wasserstein GANs,Low,Low,Low,Low,No,0,0,0,0,0,0.00,Low,PASS
+8,Liu et al. (2020),Variational Quantum Circuits for Quantum State Tomography,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+9,Broughton et al. (2020),TensorFlow Quantum: A Software Framework for Quantum Machine Learning,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+10,Bausch (2020),Recurrent Quantum Neural Networks,Low,Low,Low,Low,No,0,0,0,0,0,0.00,Low,PASS
+11,De Oliveira et al. (2021),Quantum One-class Classification With a Distance-based Classifier,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+12,Araujo et al. (2021),A divide-and-conquer algorithm for quantum state preparation,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+13,Zlokapa et al. (2021),Quantum adiabatic machine learning with zooming,Moderate,Moderate,Moderate,Moderate,Yes,1,1,1,1,4,1.00,Moderate,PASS
+14,Schuld et al. (2021),The effect of data encoding on the expressive power of variational quantum machine learning models,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+15,Liu et al. (2021),A rigorous and robust quantum speed-up in supervised machine learning,High,Moderate,Moderate,Moderate,Yes,2,1,1,1,5,1.25,Moderate,PASS
+16,Jerbi et al. (2021),Quantum enhancements for deep reinforcement learning in large spaces,High,Moderate,Moderate,High,Yes,2,1,1,2,6,1.50,High,PASS
+17,Hubregtsen et al. (2021),Evaluation of Parameterized Quantum Circuits,High,Moderate,High,High,Yes,2,1,2,2,7,1.75,High,PASS
+18,Abbas et al. (2021),The power of quantum neural networks,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+19,Li et al. (2021),VSQL: Variational Shadow Quantum Learning for Classification,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+20,Schuld (2021),Supervised quantum machine learning models are kernel methods,Moderate,Moderate,Moderate,Moderate,Yes,1,1,1,1,4,1.00,Moderate,PASS
+21,Zhao et al. (2021) (LOCCNet),Practical distributed quantum information processing with LOCCNet,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+22,Haug & Kim (2021),Optimal training of variational quantum algorithms without barren plateaus,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+23,Chehimi & Saad (2022),Quantum Federated Learning with Quantum Data,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+24,Roget et al. (2022),Quantum Perceptron Revisited: Computational-Statistical Tradeoffs,High,Moderate,Moderate,High,Yes,2,1,1,2,6,1.50,High,PASS
+25,Kübler et al. (2021),The Inductive Bias of Quantum Kernels,High,Moderate,Moderate,High,No,2,1,1,2,6,1.50,High,PASS
+26,Qian et al. (2022),The dilemma of quantum neural networks,Moderate,Moderate,Moderate,Moderate,Yes,1,1,1,1,4,1.00,Moderate,PASS
+27,Mattern et al. (2021),Variational Quanvolutional Neural Networks with enhanced image encoding,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+28,Thumwanit et al. (2021),Trainable Discrete Feature Embeddings for Variational Quantum Classifier,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+29,"Zlokapa, Neven, et al. (2021)",A quantum algorithm for training wide and deep classical neural networks,High,Moderate,Moderate,High,Yes,2,1,1,2,6,1.50,High,PASS
+30,Haug et al. (2023),Quantum machine learning of large datasets using randomized measurements,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+31,Lockwood (2021),Optimizing Quantum Variational Circuits with Deep Reinforcement Learning,Moderate,Moderate,Moderate,Moderate,Yes,1,1,1,1,4,1.00,Moderate,PASS
+32,Schatzki et al. (2021),Entangled Datasets for Quantum Machine Learning,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+33,Jerbi et al. (2023),Quantum Machine Learning Beyond Kernel Methods,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+34,Shaydulin & Wild (2022),Importance of Kernel Bandwidth in Quantum Machine Learning,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+35,Quiroga et al. (2021),Discriminating Quantum States with Quantum Machine Learning,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+36,Wright (2022),Design and Implementation of a Quantum Kernel for Natural Language Processing,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+37,Park et al. (2023),Variational Quantum Approximate Support Vector Machine with Inference Transfer,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+38,Di Marcantonio et al. (2023),Quantum Advantage Seeker with Kernels (QuASK): a software framework to speed up the research in quantum machine learning,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+39,Guan et al. (2022),Verifying Fairness in Quantum Machine Learning,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+40,Chittoor & Simeone (2023),Quantum Machine Learning for Distributed Quantum Protocols with Local Operations and Noisy Classical Communications,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+41,Wu et al. (2022),Scalable Quantum Neural Networks for Classification,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+42,Wang et al. (2021),Variational quantum Gibbs state preparation with a truncated Taylor series,High,Moderate,Moderate,High,No,2,1,1,2,6,1.50,High,PASS
+43,Luo et al. (2023),QuACK: Accelerating Gradient-Based Quantum Optimization with Koopman Operator Learning,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+44,Tsang et al. (2023),Hybrid Quantum-Classical Generative Adversarial Network for High Resolution Image Generation,Moderate,High,Moderate,Moderate,Yes,1,2,1,1,5,1.25,Moderate,PASS
+45,Altmann et al. (2023),SEQUENT: Towards Traceable Quantum Machine Learning using Sequential Quantum Enhanced Training,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+46,Heese et al. (2023),Explaining Quantum Circuits with Shapley Values: Towards Explainable Quantum Machine Learning,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+47,Smaldone et al. (2023),Quantum Convolutional Neural Networks for Multi-Channel Supervised Learning,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+48,Akter et al. (2022),Software Supply Chain Vulnerabilities Detection in Source Code: Performance Comparison between Traditional and Quantum Machine Learning Algorithms,Moderate,Moderate,Moderate,Moderate,Yes,1,1,1,1,4,1.00,Moderate,PASS
+49,Kiwit et al. (2023),Application-Oriented Benchmarking of Quantum Generative Learning Using QUARK,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+50,Weitz et al. (2023),Sub-universal variational circuits for combinatorial optimization problems,Moderate,Moderate,Moderate,Moderate,Yes,1,1,1,1,4,1.00,Moderate,PASS
+51,Wadhwa & Doosti (2023),Learning Quantum Processes with Quantum Statistical Queries,High,High,High,High,No,2,2,2,2,8,2.00,High,PASS
+52,Kundu et al. (2024),Enhancing variational quantum state diagonalization using reinforcement learning techniques,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+53,Gil-Fuster et al. (2024),Understanding quantum machine learning also requires rethinking generalization,High,Moderate,Moderate,Moderate,No,2,1,1,1,5,1.25,Moderate,PASS
+54,Mahmud et al. (2024),Quantum Convolutional Neural Networks with Interaction Layers for Classification of Classical Data,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+55,Zhang et al. (2024),Generative Quantum Machine Learning via Denoising Diffusion Probabilistic Models,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+56,Schmid et al. (2024),general learning scheme for classical and quantum Ising machines,Moderate,Moderate,Moderate,Moderate,Yes,1,1,1,1,4,1.00,Moderate,PASS
+57,Srikumar et al. (2024),A kernel-based quantum random forest for improved classification,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+58,Kreplin et al. (2025),sQUlearn– A Python Library for Quantum Machine Learning,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+59,Berberich et al. (2024),Training robust and generalizable quantum models,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+60,Altmann et al. (2024),Challenges for Reinforcement Learning in Quantum Circuit Design,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+61,Anagolum et al. (2024),Élivágar: Efficient Quantum Circuit Search for Classification,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+62,Bowles et al. (2024),Better than classical? The subtle art of benchmarking quantum machine learning models,Moderate,Low,Moderate,Low,Yes,1,0,1,0,2,0.50,Low,PASS
+63,Power & Guha (2024),Feature Importance and Explainability in Quantum Machine Learning,Low,Low,Moderate,Low,No,0,0,1,0,1,0.25,Low,PASS
+64,Brand & Petruccione (2024),A Quantum Leaky Integrate-and-Fire Spiking Neuron and Network,Moderate,Moderate,Moderate,Moderate,No,1,1,1,1,4,1.00,Moderate,PASS
+65,Arnott et al. (2024),Reverse Map Projections as Equivariant Quantum Embeddings,Moderate,Low,Moderate,Low,No,1,0,1,0,2,0.50,Low,PASS
+66,Schleich et al. (2024),Quantum Deep Equilibrium Models,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
+67,Kempkes et al. (2025),Double descent in quantum machine learning,Moderate,Low,Moderate,Low,No,1,0,1,0,2,0.50,Low,PASS
+68,Chittoor et al. (2024),QuLTSF: Long-Term Time Series Forecasting with Quantum Machine Learning,High,High,High,High,Yes,2,2,2,2,8,2.00,High,PASS
