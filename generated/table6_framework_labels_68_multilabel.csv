@@ -1,0 +1,10 @@
+﻿Framework_or_Implementation_Label,Number_of_Papers,Percentage_of_68,Counting_Rule
+Custom / study-specific implementation,45,66.2,Non-exclusive; paper may contribute to multiple labels
+PennyLane,9,13.2,Non-exclusive; paper may contribute to multiple labels
+Qiskit,8,11.8,Non-exclusive; paper may contribute to multiple labels
+TensorFlow Quantum,7,10.3,Non-exclusive; paper may contribute to multiple labels
+Paddle Quantum / PaddlePaddle,2,2.9,Non-exclusive; paper may contribute to multiple labels
+Not specified,1,1.5,Non-exclusive; paper may contribute to multiple labels
+Python-only / software label,1,1.5,Non-exclusive; paper may contribute to multiple labels
+Quantum annealing platform,1,1.5,Non-exclusive; paper may contribute to multiple labels
+Quantum-inspired classical implementation,1,1.5,Non-exclusive; paper may contribute to multiple labels
