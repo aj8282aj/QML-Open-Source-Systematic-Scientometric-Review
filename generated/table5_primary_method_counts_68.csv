@@ -1,0 +1,10 @@
+﻿Category,Number_of_Papers,Percentage_of_68
+Variational neural / hybrid models,20,29.4
+"QML software, theory & evaluation methods",14,20.6
+"Quantum kernel, feature-map & distance methods",10,14.7
+"Quantum-state, process, protocol & model-training methods",8,11.8
+Adjacent quantum / quantum-inspired methods,6,8.8
+Quantum reinforcement learning,4,5.9
+Quantum generative models,3,4.4
+Unsupervised learning & clustering,2,2.9
+Quantum annealing and adiabatic learning,1,1.5
