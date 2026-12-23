@@ -4,12 +4,12 @@ data/01_final_68_paper_dataset.csv,Main 68-paper review corpus with stable Paper
 data/02_extracted_metadata_and_classifications.csv,Extracted metadata and classifications with repository-readiness fields,Assessment values aligned by Paper_ID to Appendix A3
 data/03_reproducibility_assessment_Table_A3.csv,Compatibility export of Appendix A3 assessment data,Corrected to main-paper ID sequence; uses Overall Repository Readiness
 data/06_author_counts_Figure_8.csv,Author publication frequencies,Derived from 68-paper corpus
-data/07_subject_category_data_Figure_10.csv,Paper-to-arXiv-class associations,Matched metadata; available for 38 papers
-data/08_subject_category_counts_Figure_10.csv,All available arXiv-class frequency counts,Derived from paper-to-class associations
+data/07_subject_category_data_Figure_10.csv,Paper-to-arXiv-class associations,109 rows; 38 papers; class codes complete including cs.CC
+data/08_subject_category_counts_Figure_10.csv,All available arXiv-class frequency counts,Regenerated from 109 paper-to-class associations
 data/Figure_10_threshold2_nodes.csv,Figure 10 retained nodes,Recomputed using occurrence threshold >=2
-data/Figure_10_threshold2_edges.csv,Figure 10 co-occurrence links,Recomputed from distinct shared paper IDs
-data/Figure_10_caption.txt,Corrected Figure 10 caption,Updated
-data/Figure_10_regeneration_notes.md,Figure 10 regeneration method and limitations,Updated
+data/Figure_10_threshold2_edges.csv,Figure 10 displayed links,12 supported pairs with at least two distinct shared papers
+data/Figure_10_caption.txt,Corrected Figure 10 caption,Updated to state node and edge occurrence thresholds
+data/Figure_10_regeneration_notes.md,Figure 10 regeneration method and limitations,Updated for separate node and edge thresholds and 38-paper metadata coverage
 vosviewer/figure_10_subject_category_network/subject_category_nodes.csv,Unfiltered subject-category nodes,Source network data retained for audit
 vosviewer/figure_10_subject_category_network/subject_category_edges.csv,Unfiltered subject-category edges,Source network data retained for audit
 vosviewer/figure_10_subject_category_network/figure_10_network.txt,Unfiltered network edge list,Source network data retained for audit
@@ -45,3 +45,9 @@ data/20_institution_audit_Figure_7_62.csv,Paper-ID audit for the 13 institutions
 generated/institution_counts_figure7_62.csv,Recalculated Figure 7 institution frequencies,Derived from data/20_institution_audit_Figure_7_62.csv; threshold of at least three eligible papers
 data/03_repository_readiness_assessment_68_aligned.csv,Authoritative 68-row repository-readiness audit for Appendix A3,Aligned by Paper_ID; includes four ordinal dimensions numeric scores total mean separate benchmark and derived category
 scripts/reproduce_table_A3_readiness.py,Validation and regeneration of Appendix A3 readiness scores,Recalculates the four-score mean and verifies unique IDs and aggregate counts
+data/Figure_8_top_authors_cutoff_68.csv,Figure 8 displayed author set,All authors tied at the fifth-ranked publication-frequency threshold are included
+scripts/reproduce_figure_8.py,Figure 8 regeneration script,Recalculates author frequencies from the 68-paper crosswalk and retains ties at the display cutoff
+data/Figure_10_all_positive_edges.csv,All positively supported Figure 10 class pairs,19 positive pairs with supporting paper IDs; includes seven pairs below the display threshold
+scripts/reproduce_figure_10.py,Figure 10 regeneration script,Recalculates node and edge counts from 38-paper arXiv class associations and regenerates the figure
+data/Figure_7_response_audit_68_papers.csv,Paper-by-institution audit for Figure 7,68-paper long-form institution audit supporting all institution counts
+data/Figure_7_all_institution_counts.csv,All institution frequencies for Figure 7,150 normalized institutions recalculated from the 68-paper audit
