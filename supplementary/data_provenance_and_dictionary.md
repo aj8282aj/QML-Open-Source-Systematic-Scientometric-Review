@@ -15,3 +15,9 @@
 `arXiv_Categories` contains the arXiv subject classes available in the matched RIS records. The manuscript revision should describe Figure 10 using arXiv terminology consistently.
 
 The country and institution CSVs currently contain the corrected values used by the corresponding figures. The country file contains all country bars represented in the revised figure; the institution file contains the leading institutions displayed in Figure 7.
+
+## Repository-readiness audit alignment
+
+Appendix A, Table A3 and the repository assessment exports use the 68-paper main-table ID sequence. Join on `Paper_ID`, not row position. The authoritative aligned assessment is `data/03_repository_readiness_assessment_68_aligned.csv`; the assessment columns in `data/02_extracted_metadata_and_classifications.csv` are merged by this ID and must match it. The former `data/03_reproducibility_assessment_Table_A3.csv` filename is retained for compatibility, but the file is corrected to the same ID order and uses the label `Overall Repository Readiness`.
+
+The four core scores are High=2, Moderate=1, and Low=0. Total score is their sum; mean score is total/4. The thresholds are High ≥1.50, Moderate >0.50 and <1.50, and Low ≤0.50. Benchmark reporting is separate and excluded from the composite.
