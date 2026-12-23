@@ -129,6 +129,42 @@ def main() -> None:
     write_counts(OUT / "framework_counts_62.csv", "Framework_Category", frameworks)
     write_counts(OUT / "learning_domain_counts_62.csv", "Primary_Learning_Domain", domains)
 
+    # Paper-level crosswalk for Tables 5-7. The original metadata fields are
+    # preserved alongside the mutually exclusive primary classifications used
+    # in the tables. A blank original application-domain value is not imputed;
+    # the separately coded primary task/domain field is shown explicitly.
+    crosswalk_rows = []
+    for r in studies:
+        method = r["Primary_Method_Family"].strip()
+        primary_domain = r["Primary_Learning_Task_or_Domain"].strip()
+        if not method or not primary_domain:
+            raise ValueError(
+                f"Missing primary classification for Original_Screening_ID={r['Original_Screening_ID']}"
+            )
+        crosswalk_rows.append({
+            "Final_Corpus_ID": r["Final_Corpus_ID"],
+            "Original_Screening_ID": r["Original_Screening_ID"],
+            "Year": r["Year"],
+            "Title": r["Title"],
+            "Original_Algorithm_Type_Metadata": r["Original_Algorithm_Type_Metadata"],
+            "Primary_Method_Family": method,
+            "Original_Quantum_Framework_Metadata": r["Original_Quantum_Framework_Metadata"],
+            "Normalized_Framework_Category": framework_bucket(r.get("Original_Quantum_Framework_Metadata", "")),
+            "Original_Application_Domain_Metadata": r["Original_Application_Domain_Metadata"],
+            "Primary_Learning_Task_or_Domain": primary_domain,
+        })
+    crosswalk_fields = [
+        "Final_Corpus_ID", "Original_Screening_ID", "Year", "Title",
+        "Original_Algorithm_Type_Metadata", "Primary_Method_Family",
+        "Original_Quantum_Framework_Metadata", "Normalized_Framework_Category",
+        "Original_Application_Domain_Metadata", "Primary_Learning_Task_or_Domain",
+    ]
+    if len(crosswalk_rows) != 62:
+        raise ValueError(f"Expected 62 classification crosswalk rows, found {len(crosswalk_rows)}")
+    if sum(methods.values()) != 62 or sum(frameworks.values()) != 62 or sum(domains.values()) != 62:
+        raise ValueError("Tables 5-7 classifications must each assign exactly one category to every study")
+    write_csv(OUT / "classification_crosswalk_62.csv", crosswalk_fields, crosswalk_rows)
+
     # Repository readiness: the four repository-focused ordinal dimensions form
     # the composite. Benchmark reporting is intentionally a separate Yes/No
     # indicator and is not included in the composite score.
