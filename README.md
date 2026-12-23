@@ -63,3 +63,23 @@ The repository-readiness assessment is now aligned to the same 68-paper ID seque
 
 For each of the four core dimensions, High = 2, Moderate = 1, and Low = 0. The total is the sum of the four dimension scores (0–8), and the unweighted mean is the total divided by four (0–2). High readiness is assigned for a mean ≥ 1.50 (total 6–8); Moderate for a mean > 0.50 and < 1.50 (total 3–5); and Low for a mean ≤ 0.50 (total 0–2). Benchmark reporting is a separate Yes/No field and is excluded from this calculation. The composite describes observable repository readiness; it is not a test of code execution or independent reproduction.
 
+
+## Scientometric figure source data and regeneration
+
+### Figure 7 — institutional affiliations
+The paper-level audit in `data/Figure_7_response_audit_68_papers.csv` contains 68 unique paper IDs and the normalized institution names associated with each paper. The complete frequency file `data/Figure_7_all_institution_counts.csv` contains 150 institutions and was independently recalculated from that audit. Figure 7 displays the 16 institutions occurring in at least three reviewed papers. Institution normalization is based on publication affiliation statements and is documented as a judgment-based step.
+
+### Figure 8 — author frequencies
+The full author-frequency file is `data/06_author_counts_Figure_8.csv`. The fifth-ranked frequency is three papers, shared by four authors; consequently, six authors are shown to include all ties at the cutoff. The six-row output is `data/Figure_8_top_authors_cutoff_68.csv`. Regenerate the summary and figure with `python scripts/reproduce_figure_8.py`.
+
+### Figure 10 — arXiv subject-category co-occurrence
+The paper-to-class source contains 109 associations for 38 of the 68 reviewed papers. It contains 22 arXiv subject classes after completing the class-code mapping for Computer Science - Computational Complexity (`cs.CC`). Nodes are retained at an occurrence threshold of at least two distinct papers (eight nodes). Pairwise link weights count distinct shared paper IDs. Nineteen node pairs have positive support, but only 12 meet the displayed edge threshold of at least two distinct papers; seven single-paper links are retained in the all-positive audit but excluded from the figure. The figure therefore uses 38/68 metadata-bearing papers, eight qualifying classes, and 12 qualifying links—not the full 68-paper corpus as the subject-metadata denominator.
+
+- `data/07_subject_category_data_Figure_10.csv` — paper-level class associations.
+- `data/08_subject_category_counts_Figure_10.csv` — class counts for all source classes.
+- `data/Figure_10_threshold2_nodes.csv` — the eight displayed nodes.
+- `data/Figure_10_all_positive_edges.csv` — all 19 supported pairs and their supporting paper IDs.
+- `data/Figure_10_threshold2_edges.csv` — the 12 displayed pairs with at least two shared papers.
+- `scripts/reproduce_figure_10.py` — regenerates the audit CSV files and Figure 10.
+
+The original VOSviewer project file was not deposited. The current node counts, pairwise co-occurrences, and displayed thresholds are regenerated from the deposited paper-level associations; the node layout and color families are presentation choices, not recovered VOSviewer coordinates or clusters.
