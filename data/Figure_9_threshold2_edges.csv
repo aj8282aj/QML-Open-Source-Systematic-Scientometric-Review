@@ -1,0 +1,54 @@
+Source_ID,Source_Author,Target_ID,Target_Author,Coauthorship_Strength
+1,"Dunjko, Vedran",3,"Jerbi, Sofiene",3
+1,"Dunjko, Vedran",4,"Lockwood, Owen",1
+1,"Dunjko, Vedran",6,"Zlokapa, Alexander",1
+1,"Dunjko, Vedran",14,"Gil-Fuster, Elies",1
+1,"Dunjko, Vedran",16,"Ijaz, Aroosa",1
+1,"Dunjko, Vedran",21,"Neven, Hartmut",1
+1,"Dunjko, Vedran",26,"Wiersema, Roeland",1
+2,"Schuld, Maria",25,"Vargas-Hernández, Rodrigo A.",1
+2,"Schuld, Maria",26,"Wiersema, Roeland",1
+2,"Schuld, Maria",27,"Willmann, Moritz",1
+3,"Jerbi, Sofiene",4,"Lockwood, Owen",1
+3,"Jerbi, Sofiene",6,"Zlokapa, Alexander",1
+3,"Jerbi, Sofiene",21,"Neven, Hartmut",1
+3,"Jerbi, Sofiene",26,"Wiersema, Roeland",1
+4,"Lockwood, Owen",6,"Zlokapa, Alexander",1
+4,"Lockwood, Owen",21,"Neven, Hartmut",1
+4,"Lockwood, Owen",26,"Wiersema, Roeland",1
+7,"Ahmed, Shahnawaz",2,"Schuld, Maria",2
+7,"Ahmed, Shahnawaz",16,"Ijaz, Aroosa",1
+7,"Ahmed, Shahnawaz",20,"Meyer, Johannes Jakob",1
+7,"Ahmed, Shahnawaz",25,"Vargas-Hernández, Rodrigo A.",1
+7,"Ahmed, Shahnawaz",26,"Wiersema, Roeland",1
+7,"Ahmed, Shahnawaz",27,"Willmann, Moritz",1
+8,"Altmann, Philipp",19,"Linnhoff-Popien, Claudia",2
+8,"Altmann, Philipp",24,"Stein, Jonas",2
+9,"Aspuru-Guzik, Alán",25,"Vargas-Hernández, Rodrigo A.",1
+10,"Bravo-Prieto, Carlos",1,"Dunjko, Vedran",1
+10,"Bravo-Prieto, Carlos",14,"Gil-Fuster, Elies",2
+10,"Bravo-Prieto, Carlos",16,"Ijaz, Aroosa",1
+11,"Briegel, Hans J.",1,"Dunjko, Vedran",2
+11,"Briegel, Hans J.",3,"Jerbi, Sofiene",2
+13,"Da Silva, Adenilton J.",22,"Petruccione, Francesco",1
+14,"Gil-Fuster, Elies",16,"Ijaz, Aroosa",1
+15,"Haug, Tobias",17,"Kim, M S",2
+16,"Ijaz, Aroosa",2,"Schuld, Maria",1
+16,"Ijaz, Aroosa",20,"Meyer, Johannes Jakob",1
+16,"Ijaz, Aroosa",25,"Vargas-Hernández, Rodrigo A.",1
+16,"Ijaz, Aroosa",26,"Wiersema, Roeland",1
+16,"Ijaz, Aroosa",27,"Willmann, Moritz",1
+18,"Li, Guangxi",5,"Wang, Xin",2
+18,"Li, Guangxi",23,"Song, Zhixin",1
+19,"Linnhoff-Popien, Claudia",24,"Stein, Jonas",2
+20,"Meyer, Johannes Jakob",2,"Schuld, Maria",2
+20,"Meyer, Johannes Jakob",25,"Vargas-Hernández, Rodrigo A.",1
+20,"Meyer, Johannes Jakob",26,"Wiersema, Roeland",1
+20,"Meyer, Johannes Jakob",27,"Willmann, Moritz",1
+21,"Neven, Hartmut",6,"Zlokapa, Alexander",2
+21,"Neven, Hartmut",26,"Wiersema, Roeland",1
+23,"Song, Zhixin",5,"Wang, Xin",2
+25,"Vargas-Hernández, Rodrigo A.",26,"Wiersema, Roeland",1
+25,"Vargas-Hernández, Rodrigo A.",27,"Willmann, Moritz",1
+26,"Wiersema, Roeland",6,"Zlokapa, Alexander",1
+26,"Wiersema, Roeland",27,"Willmann, Moritz",1
