@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data" / "22_final_68_review_corpus_with_classification_crosswalk.csv"
 OUT_CSV = ROOT / "data" / "Figure_8_top_authors_cutoff_68.csv"
 OUT_PNG = ROOT / "figures" / "Figure_8_top_authors_68.png"
+OUT_SVG = ROOT / "figures" / "Figure_8_top_authors_68.svg"
 
 with SOURCE.open("r", encoding="utf-8-sig", newline="") as stream:
     papers = list(csv.DictReader(stream))
@@ -51,6 +52,8 @@ for bar, value in zip(bars, values[::-1]):
             va="center", fontweight="bold")
 fig.tight_layout()
 fig.savefig(OUT_PNG, bbox_inches="tight")
+fig.savefig(OUT_SVG, format="svg", bbox_inches="tight")
 print(f"Included {len(top)} authors at the rank-five cutoff of {cutoff} papers.")
 print(OUT_CSV)
 print(OUT_PNG)
+print(OUT_SVG)
