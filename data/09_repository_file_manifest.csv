@@ -46,9 +46,9 @@ generated/institution_counts_figure7_62.csv,Historical 62-paper Figure 7 institu
 data/03_repository_readiness_assessment_68_aligned.csv,Authoritative 68-row repository-readiness audit for Appendix A3,Aligned by Paper_ID; includes four ordinal dimensions numeric scores total mean separate benchmark and derived category
 scripts/reproduce_table_A3_readiness.py,Validation and regeneration of Appendix A3 readiness scores,Recalculates the four-score mean and verifies unique IDs and aggregate counts
 data/Figure_8_top_authors_cutoff_68.csv,Figure 8 displayed author set,All authors tied at the fifth-ranked publication-frequency threshold are included
-scripts/reproduce_figure_8.py,Figure 8 regeneration script,Recalculates author frequencies from the 68-paper crosswalk and retains ties at the display cutoff
+scripts/reproduce_figure_8.py,Figure 8 regeneration script,Recalculates author frequencies and regenerates the top-author CSV plus PNG and SVG exports from the 68-paper crosswalk
 data/Figure_10_all_positive_edges.csv,All positively supported Figure 10 class pairs,19 positive pairs with supporting paper IDs; includes seven pairs below the display threshold
-scripts/reproduce_figure_10.py,Figure 10 regeneration script,Recalculates node and edge counts from 38-paper arXiv class associations and regenerates the figure
+scripts/reproduce_figure_10.py,Figure 10 regeneration script,Recalculates node and edge counts from 38-paper arXiv class associations and regenerates audit CSVs plus PNG and SVG exports
 data/Figure_7_response_audit_68_papers.csv,Paper-by-institution audit for Figure 7,68-paper long-form institution audit supporting all institution counts
 data/Figure_7_all_institution_counts.csv,All institution frequencies for Figure 7,150 normalized institutions recalculated from the 68-paper audit
 figures/Figure_6_corrected_country_distribution.png,Current Figure 6 country-distribution export,68-paper figure; checked against manuscript figure
