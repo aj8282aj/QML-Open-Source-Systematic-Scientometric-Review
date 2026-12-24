@@ -109,9 +109,10 @@ for edge in kept_edges:
     x1, y1 = positions[edge["Source_ID"]]
     x2, y2 = positions[edge["Target_ID"]]
     width = 1.5 + (edge["Coauthorship_Strength"] - 1) * 1.4
+    edge_color = colors[edge["Source_ID"]]
     parts.append(
         f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" '
-        f'stroke="{colors[edge["Source_ID"]]}" stroke-width="{width}" '
+        f'stroke="{edge_color}" stroke-width="{width}" '
         'stroke-opacity=".42" stroke-linecap="round"/>'
     )
 for node in kept_nodes:
@@ -120,8 +121,9 @@ for node in kept_nodes:
     radius = 9 + node["Publication_Count"] * 3.1
     dx, dy, anchor = label_offsets[node_id]
     name = escape(node["Author"])
+    node_color = colors[node_id]
     parts.append(
-        f'<circle cx="{x}" cy="{y}" r="{radius}" fill="{colors[node_id]}" stroke="#fff" stroke-width="3"/>'
+        f'<circle cx="{x}" cy="{y}" r="{radius}" fill="{node_color}" stroke="#fff" stroke-width="3"/>'
         f'<text x="{x+dx}" y="{y+dy}" text-anchor="{anchor}" font-family="Arial,sans-serif" '
         'font-size="18" fill="#1f2937" '
         'style="paint-order:stroke;stroke:#ffffff;stroke-width:4px;stroke-linejoin:round">'
