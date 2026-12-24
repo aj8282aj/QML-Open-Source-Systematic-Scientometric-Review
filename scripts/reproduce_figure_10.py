@@ -24,6 +24,7 @@ NODES = ROOT / "data" / "Figure_10_threshold2_nodes.csv"
 ALL_EDGES = ROOT / "data" / "Figure_10_all_positive_edges.csv"
 EDGES = ROOT / "data" / "Figure_10_threshold2_edges.csv"
 OUT_PNG = ROOT / "figures" / "Figure_10_subject_category_cooccurrence.png"
+OUT_SVG = ROOT / "figures" / "Figure_10_subject_category_cooccurrence_68.svg"
 
 def read_rows(path):
     with path.open("r", encoding="utf-8-sig", newline="") as stream:
@@ -237,6 +238,7 @@ fig.text(
 )
 OUT_PNG.parent.mkdir(parents=True, exist_ok=True)
 fig.savefig(OUT_PNG, dpi=220, bbox_inches="tight", facecolor="white")
+fig.savefig(OUT_SVG, format="svg", bbox_inches="tight", facecolor="white")
 print(f"Validated 38 papers, {len(source)} associations, {len(retained)} nodes, "
       f"{len(edges)} positive pairs, and {len(shown)} displayed links.")
 print(COUNTS)
@@ -244,3 +246,4 @@ print(NODES)
 print(ALL_EDGES)
 print(EDGES)
 print(OUT_PNG)
+print(OUT_SVG)
