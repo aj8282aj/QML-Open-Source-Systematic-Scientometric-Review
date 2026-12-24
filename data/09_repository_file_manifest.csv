@@ -10,22 +10,22 @@ data/Figure_10_threshold2_nodes.csv,Figure 10 retained nodes,Recomputed using oc
 data/Figure_10_threshold2_edges.csv,Figure 10 displayed links,12 supported pairs with at least two distinct shared papers
 data/Figure_10_caption.txt,Corrected Figure 10 caption,Updated to state node and edge occurrence thresholds
 data/Figure_10_regeneration_notes.md,Figure 10 regeneration method and limitations,Updated for separate node and edge thresholds and 38-paper metadata coverage
-vosviewer/figure_10_subject_category_network/subject_category_nodes.csv,Unfiltered subject-category nodes,Source network data retained for audit
-vosviewer/figure_10_subject_category_network/subject_category_edges.csv,Unfiltered subject-category edges,Source network data retained for audit
-vosviewer/figure_10_subject_category_network/figure_10_network.txt,Unfiltered network edge list,Source network data retained for audit
-vosviewer/figure_10_subject_category_network/figure_10_map.txt,Unfiltered network map,Source network data retained for audit
-vosviewer/figure_9_coauthorship_network/coauthorship_nodes.csv,Co-authorship nodes,Source network data
-vosviewer/figure_9_coauthorship_network/coauthorship_edges.csv,Co-authorship edges,Source network data
+vosviewer/figure_10_subject_category_network/subject_category_nodes.csv,Unfiltered subject-category nodes,22-class source network retained for audit; current Figure 10 displays eight classes meeting the two-paper threshold
+vosviewer/figure_10_subject_category_network/subject_category_edges.csv,Unfiltered subject-category edges,52-link source network retained for audit; current Figure 10 displays 12 links meeting the two-shared-paper threshold
+vosviewer/figure_10_subject_category_network/figure_10_network.txt,Unfiltered subject-category edge list,22-class source network with 52 positive links; not the thresholded Figure 10 display
+vosviewer/figure_10_subject_category_network/figure_10_map.txt,Unfiltered subject-category map,22-class source network; not the thresholded Figure 10 display
+vosviewer/figure_9_coauthorship_network/coauthorship_nodes.csv,Complete unfiltered co-authorship node source,326-author source network; current manuscript Figure 9 retains 27 authors with at least two papers
+vosviewer/figure_9_coauthorship_network/coauthorship_edges.csv,Complete unfiltered co-authorship edge source,3,203-link source network; current manuscript Figure 9 retains 53 links among the 27 displayed authors
 source_metadata/raw_affiliations_68_papers.txt,Raw affiliations from 68 papers,Supporting source metadata
 source_metadata/Myeeeeeeeibrary.ris,Bibliographic metadata export,Supporting source metadata
 source_metadata/matching_report.json,Metadata matching report,Supporting source metadata
 supplementary/data_provenance_and_dictionary.md,Supplementary data dictionary,Repository documentation
 supplementary/data_provenance_and_reconstruction_notes.md,Original provenance notes,Historical provenance record
-data/16_final_62_qml_corpus.csv,Authoritative final 62-study analytical corpus,Final dataset for revised manuscript with original screening IDs and primary classifications
-data/17_screening_decision_log_68.csv,Record-level screening decisions,68 later-stage candidates: 62 included and six excluded with rationales
-data/18_paper_country_audit_62.csv,Paper-level country affiliation crosswalk,Normalized affiliations for 62 included studies
-data/19_country_counts_Figure_6_62.csv,Country frequencies for Figure 6,Recalculated from the final paper-country crosswalk
-scripts/reproduce_analysis.py,Reproduction script,Regenerates descriptive summaries and network source data from the final 62-study corpus
+data/16_final_62_qml_corpus.csv,Historical 62-paper direct-QML subset,Previous-revision dataset; not the denominator for current 68-paper tables or figures
+data/17_screening_decision_log_68.csv,Record-level screening decisions for the 68-paper review corpus,62 direct QML studies and six retained adjacent works; adjacent works are not excluded from the review corpus
+data/18_paper_country_audit_62.csv,Historical 62-paper country affiliation audit,Previous-revision 62-paper subset; not the source for current Figure 6
+data/19_country_counts_Figure_6_62.csv,Historical 62-paper country frequencies,Previous-revision Figure 6 counts; use the corrected 68-paper Figure 6 data files instead
+scripts/reproduce_analysis.py,Historical 62-paper reproduction script,Recreates previous-revision 62-paper summaries and networks; not the current 68-paper analysis pipeline
 generated/year_counts_62.csv,Annual publication counts, final 62-study corpus,Derived paper-level frequency table
 generated/method_family_counts_62.csv,Primary method-family counts, final 62-study corpus,Derived from data/16_final_62_qml_corpus.csv
 generated/framework_counts_62.csv,Normalized implementation-framework counts,Derived using the repository framework normalization rule
@@ -40,9 +40,9 @@ generated/coauthorship_edges_62.csv,Co-authorship network edges,Edge weight is t
 generated/arxiv_class_counts_62.csv,arXiv subject-class frequencies,Derived from arXiv_Categories in the final corpus
 generated/arxiv_cooccurrence_nodes_62.csv,Figure 10 subject-class nodes,Minimum node occurrence threshold of two papers
 generated/arxiv_cooccurrence_edges_62.csv,Figure 10 subject-class links,Minimum edge weight threshold of two shared papers
-generated/reproduction_summary.md,Summary of regenerated 62-study calculations,Reports counts, thresholds, and known audit limitations
-data/20_institution_audit_Figure_7_62.csv,Paper-ID audit for the 13 institutions shown in Figure 7,Counts and final/original paper IDs after the six eligibility exclusions
-generated/institution_counts_figure7_62.csv,Recalculated Figure 7 institution frequencies,Derived from data/20_institution_audit_Figure_7_62.csv; threshold of at least three eligible papers
+generated/reproduction_summary.md,Historical 62-paper reproduction summary,Previous-revision counts and limitations; not the current 68-paper results
+data/20_institution_audit_Figure_7_62.csv,Historical 62-paper institutional audit,Previous-revision 13-institution output; current Figure 7 shows 16 institutions from the 68-paper corpus
+generated/institution_counts_figure7_62.csv,Historical 62-paper Figure 7 institution counts,Previous-revision output; not used for the current 68-paper Figure 7
 data/03_repository_readiness_assessment_68_aligned.csv,Authoritative 68-row repository-readiness audit for Appendix A3,Aligned by Paper_ID; includes four ordinal dimensions numeric scores total mean separate benchmark and derived category
 scripts/reproduce_table_A3_readiness.py,Validation and regeneration of Appendix A3 readiness scores,Recalculates the four-score mean and verifies unique IDs and aggregate counts
 data/Figure_8_top_authors_cutoff_68.csv,Figure 8 displayed author set,All authors tied at the fifth-ranked publication-frequency threshold are included
@@ -51,3 +51,11 @@ data/Figure_10_all_positive_edges.csv,All positively supported Figure 10 class p
 scripts/reproduce_figure_10.py,Figure 10 regeneration script,Recalculates node and edge counts from 38-paper arXiv class associations and regenerates the figure
 data/Figure_7_response_audit_68_papers.csv,Paper-by-institution audit for Figure 7,68-paper long-form institution audit supporting all institution counts
 data/Figure_7_all_institution_counts.csv,All institution frequencies for Figure 7,150 normalized institutions recalculated from the 68-paper audit
+figures/Figure_6_corrected_country_distribution.png,Current Figure 6 country-distribution export,68-paper figure; checked against manuscript figure
+figures/figure_7_institutional_affiliations.png,Current Figure 7 institution-distribution export,68-paper figure; 16 institutions; checked against manuscript figure
+figures/Figure_8_top_authors_68.svg,Current Figure 8 vector export,68-paper top-author display; six authors including all ties at cutoff
+figures/Figure_9_coauthorship_network_68.svg,Current Figure 9 vector export,27 authors and 53 links after the two-publication threshold
+figures/Figure_10_subject_category_cooccurrence_68.svg,Current Figure 10 vector export,Eight subject classes and 12 displayed links after separate thresholds
+data/Figure_9_threshold2_nodes.csv,Figure 9 displayed author nodes,27 authors with at least two publications
+data/Figure_9_threshold2_edges.csv,Figure 9 displayed co-authorship links,53 links among the 27 retained authors
+scripts/reproduce_figure_9.py,Figure 9 threshold and vector-export regeneration script,Filters the complete source network and regenerates the 27-node/53-link audit and SVG
