@@ -15,7 +15,7 @@ vosviewer/figure_10_subject_category_network/subject_category_edges.csv,Unfilter
 vosviewer/figure_10_subject_category_network/figure_10_network.txt,Unfiltered subject-category edge list,22-class source network with 52 positive links; not the thresholded Figure 10 display
 vosviewer/figure_10_subject_category_network/figure_10_map.txt,Unfiltered subject-category map,22-class source network; not the thresholded Figure 10 display
 vosviewer/figure_9_coauthorship_network/coauthorship_nodes.csv,Complete unfiltered co-authorship node source,326-author source network; current manuscript Figure 9 retains 27 authors with at least two papers
-vosviewer/figure_9_coauthorship_network/coauthorship_edges.csv,Complete unfiltered co-authorship edge source,3,203-link source network; current manuscript Figure 9 retains 53 links among the 27 displayed authors
+vosviewer/figure_9_coauthorship_network/coauthorship_edges.csv,Complete unfiltered co-authorship edge source,"3,203-link source network; current manuscript Figure 9 retains 53 links among the 27 displayed authors"
 source_metadata/raw_affiliations_68_papers.txt,Raw affiliations from 68 papers,Supporting source metadata
 source_metadata/Myeeeeeeeibrary.ris,Bibliographic metadata export,Supporting source metadata
 source_metadata/matching_report.json,Metadata matching report,Supporting source metadata
