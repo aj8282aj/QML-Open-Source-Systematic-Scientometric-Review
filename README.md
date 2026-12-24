@@ -20,7 +20,7 @@ The six adjacent records concern quantum-inspired recommendation, variational qu
 - `generated/table6_framework_labels_68_multilabel.csv`
 - `generated/table7_primary_domain_counts_68.csv`
 
-The former 62-study analytical file (`data/16_final_62_qml_corpus.csv`) is retained as a historical direct-QML subset used in the previous revision. It is not the denominator for Tables 5–7 in the 68-paper version.
+The former 62-study analytical file (`data/16_final_62_qml_corpus.csv`) is retained as a historical direct-QML subset used in the previous revision. It is not the denominator for Tables 5–7 in the 68-paper version. The other files ending in `_62.csv` under `data/` and `generated/`, together with `generated/reproduction_summary.md` and `scripts/reproduce_analysis.py`, are also historical 62-paper materials from the previous revision; they are not the current 68-paper analysis outputs. Use the 68-paper crosswalk, the current `table5`–`table7` outputs, and the figure-specific 68-paper files described below.
 
 ## Counting rules and table totals
 
@@ -66,20 +66,35 @@ For each of the four core dimensions, High = 2, Moderate = 1, and Low = 0. The t
 
 ## Scientometric figure source data and regeneration
 
+The following figure files and audits refer to the current **68-paper manuscript revision**.
+
+### Figure 6 — country affiliations
+- `figures/Figure_6_corrected_country_distribution.png` is the current 68-paper figure export. Its country counts match the figure embedded in the manuscript.
+- `data/Figure_6_paper_level_audit_corrected.csv`, `data/Figure_6_final_corrected_data.csv`, and `data/Figure_6_summary.csv` provide the paper-level audit and summarized counts.
+- `data/Figure_6_caption.txt` contains the corresponding counting rule. Country totals are paper-country occurrences and are not expected to sum to 68 because a paper may include multiple countries.
+
 ### Figure 7 — institutional affiliations
-The paper-level audit in `data/Figure_7_response_audit_68_papers.csv` contains 68 unique paper IDs and the normalized institution names associated with each paper. The complete frequency file `data/Figure_7_all_institution_counts.csv` contains 150 institutions and was independently recalculated from that audit. Figure 7 displays the 16 institutions occurring in at least three reviewed papers. Institution normalization is based on publication affiliation statements and is documented as a judgment-based step.
+- `figures/figure_7_institutional_affiliations.png` is the current 68-paper figure export. It matches the 16 institutions displayed in the manuscript.
+- `data/Figure_7_response_audit_68_papers.csv` contains the paper-level institution audit; `data/Figure_7_all_institution_counts.csv` contains all 150 normalized institution frequencies.
+- `data/Figure_7_final_data.csv` contains the 16 displayed institutions, and `data/Figure_7_method_note.txt` documents the normalization and paper-level counting rule.
 
 ### Figure 8 — author frequencies
-The full author-frequency file is `data/06_author_counts_Figure_8.csv`. The fifth-ranked frequency is three papers, shared by four authors; consequently, six authors are shown to include all ties at the cutoff. The six-row output is `data/Figure_8_top_authors_cutoff_68.csv`. Regenerate the summary and figure with `python scripts/reproduce_figure_8.py`.
+The complete author-frequency file is `data/06_author_counts_Figure_8.csv`. The top-author cutoff is tied at three papers, so six authors are shown: Dunjko (5), Schuld (4), and Jerbi, Lockwood, Xin Wang, and Zlokapa (3 each). The six-row displayed set is `data/Figure_8_top_authors_cutoff_68.csv`; the vector export is `figures/Figure_8_top_authors_68.svg`. Regenerate the data and PNG with `python scripts/reproduce_figure_8.py`.
+
+### Figure 9 — co-authorship network
+The complete source network in `vosviewer/figure_9_coauthorship_network/` contains 326 authors and 3,203 co-authorship links. The manuscript figure applies the minimum-publication threshold of two: it displays **27 authors and 53 links**. The thresholded, paper-aligned audit is provided in:
+- `data/Figure_9_threshold2_nodes.csv` — the 27 displayed authors and their publication counts.
+- `data/Figure_9_threshold2_edges.csv` — the 53 links among those retained authors, with shared-publication strengths.
+- `figures/Figure_9_coauthorship_network_68.svg` — the current vector figure export.
+
+Run `python scripts/reproduce_figure_9.py` from the repository root to regenerate the thresholded node and edge audits and the SVG export. The files under `vosviewer/figure_9_coauthorship_network/` are the complete, unfiltered source network; they should not be mistaken for the 27-author display subset.
 
 ### Figure 10 — arXiv subject-category co-occurrence
-The paper-to-class source contains 109 associations for 38 of the 68 reviewed papers. It contains 22 arXiv subject classes after completing the class-code mapping for Computer Science - Computational Complexity (`cs.CC`). Nodes are retained at an occurrence threshold of at least two distinct papers (eight nodes). Pairwise link weights count distinct shared paper IDs. Nineteen node pairs have positive support, but only 12 meet the displayed edge threshold of at least two distinct papers; seven single-paper links are retained in the all-positive audit but excluded from the figure. The figure therefore uses 38/68 metadata-bearing papers, eight qualifying classes, and 12 qualifying links—not the full 68-paper corpus as the subject-metadata denominator.
+The paper-to-class source contains 109 associations for 38 of the 68 reviewed papers. The complete source mapping contains 22 arXiv subject classes, including the completed mapping for Computer Science - Computational Complexity (`cs.CC`). The manuscript display applies separate node and edge thresholds:
+- Eight subject classes occur in at least two distinct papers.
+- Among those eight retained classes, 19 pairs have positive support; 12 pairs occur in at least two papers and are displayed, while the seven one-paper pairs remain in the audit file.
+- The displayed network is based on 38/68 metadata-bearing papers, not all 68 papers.
 
-- `data/07_subject_category_data_Figure_10.csv` — paper-level class associations.
-- `data/08_subject_category_counts_Figure_10.csv` — class counts for all source classes.
-- `data/Figure_10_threshold2_nodes.csv` — the eight displayed nodes.
-- `data/Figure_10_all_positive_edges.csv` — all 19 supported pairs and their supporting paper IDs.
-- `data/Figure_10_threshold2_edges.csv` — the 12 displayed pairs with at least two shared papers.
-- `scripts/reproduce_figure_10.py` — regenerates the audit CSV files and Figure 10.
+The current vector export is `figures/Figure_10_subject_category_cooccurrence_68.svg`. The authoritative displayed network files are `data/Figure_10_threshold2_nodes.csv` (eight nodes), `data/Figure_10_threshold2_edges.csv` (12 displayed links), and `data/Figure_10_all_positive_edges.csv` (all 19 positive pairs among the retained nodes). The source associations and complete class counts are `data/07_subject_category_data_Figure_10.csv` and `data/08_subject_category_counts_Figure_10.csv`. Run `python scripts/reproduce_figure_10.py` to regenerate the audit CSV files and PNG.
 
-The original VOSviewer project file was not deposited. The current node counts, pairwise co-occurrences, and displayed thresholds are regenerated from the deposited paper-level associations; the node layout and color families are presentation choices, not recovered VOSviewer coordinates or clusters.
+The files under `vosviewer/figure_10_subject_category_network/` retain the broader unfiltered input network (22 classes and 52 positive links). They are preserved for source-data audit and are **not** the thresholded eight-node, 12-link network displayed in the current manuscript. The original VOSviewer project file was not deposited; the current manuscript figure was regenerated from the deposited paper-level associations. Its node layout and color families are presentation choices, not recovered VOSviewer coordinates or clusters.
