@@ -26,20 +26,20 @@ data/17_screening_decision_log_68.csv,Record-level screening decisions for the 6
 data/18_paper_country_audit_62.csv,Historical 62-paper country affiliation audit,Previous-revision 62-paper subset; not the source for current Figure 6
 data/19_country_counts_Figure_6_62.csv,Historical 62-paper country frequencies,Previous-revision Figure 6 counts; use the corrected 68-paper Figure 6 data files instead
 scripts/reproduce_analysis.py,Historical 62-paper reproduction script,Recreates previous-revision 62-paper summaries and networks; not the current 68-paper analysis pipeline
-generated/year_counts_62.csv,Annual publication counts, final 62-study corpus,Derived paper-level frequency table
-generated/method_family_counts_62.csv,Primary method-family counts, final 62-study corpus,Derived from data/16_final_62_qml_corpus.csv
-generated/framework_counts_62.csv,Normalized implementation-framework counts,Derived using the repository framework normalization rule
-generated/learning_domain_counts_62.csv,Primary learning-domain counts,Derived from data/16_final_62_qml_corpus.csv
-generated/repository_readiness_scores_62.csv,Per-study readiness score and benchmark indicator,Four-dimension score recalculated for all 62 studies
-generated/repository_readiness_summary_62.csv,Readiness-dimension and benchmark totals,Derived paper-level frequency table
-generated/country_counts_figure6_62.csv,Country counts and percentages for Figure 6,Derived from the final normalized country crosswalk
-generated/paper_country_long_62.csv,Long-form paper-country affiliation crosswalk,One row per country-paper occurrence
-generated/author_counts_62.csv,Author publication frequencies,Derived from the Authors field in the final corpus
-generated/coauthorship_nodes_62.csv,Co-authorship network nodes,Authors retained at a minimum of two papers
-generated/coauthorship_edges_62.csv,Co-authorship network edges,Edge weight is the number of shared papers
-generated/arxiv_class_counts_62.csv,arXiv subject-class frequencies,Derived from arXiv_Categories in the final corpus
-generated/arxiv_cooccurrence_nodes_62.csv,Figure 10 subject-class nodes,Minimum node occurrence threshold of two papers
-generated/arxiv_cooccurrence_edges_62.csv,Figure 10 subject-class links,Minimum edge weight threshold of two shared papers
+generated/year_counts_62.csv,Historical 62-paper annual publication counts,Previous-revision frequency table; not current 68-paper results
+generated/method_family_counts_62.csv,Historical 62-paper primary method-family counts,Previous-revision output derived from data/16_final_62_qml_corpus.csv
+generated/framework_counts_62.csv,Historical 62-paper framework counts,Previous-revision output; not current 68-paper results
+generated/learning_domain_counts_62.csv,Historical 62-paper learning-domain counts,Previous-revision output derived from data/16_final_62_qml_corpus.csv
+generated/repository_readiness_scores_62.csv,Historical 62-paper repository-readiness scores,Previous-revision four-dimension scores; not the current 68-paper Appendix A3 audit
+generated/repository_readiness_summary_62.csv,Historical 62-paper readiness summary,Previous-revision aggregate; not current 68-paper Appendix A3 results
+generated/country_counts_figure6_62.csv,Historical 62-paper Figure 6 country counts,Previous-revision values; use the corrected 68-paper Figure 6 files
+generated/paper_country_long_62.csv,Historical 62-paper country crosswalk,Previous-revision paper-country occurrences; not the current Figure 6 source
+generated/author_counts_62.csv,Historical 62-paper author frequencies,Previous-revision output; use data/06_author_counts_Figure_8.csv for current Figure 8
+generated/coauthorship_nodes_62.csv,Historical 62-paper co-authorship nodes,Previous-revision network; use the 68-paper Figure 9 audit and current source network
+generated/coauthorship_edges_62.csv,Historical 62-paper co-authorship edges,Previous-revision network; not the current Figure 9 source
+generated/arxiv_class_counts_62.csv,Historical 62-paper arXiv class counts,Previous-revision output; not the current Figure 10 source
+generated/arxiv_cooccurrence_nodes_62.csv,Historical 62-paper Figure 10 nodes,Previous-revision network; not the current eight-node Figure 10 display
+generated/arxiv_cooccurrence_edges_62.csv,Historical 62-paper Figure 10 links,Previous-revision network; not the current 12-link Figure 10 display
 generated/reproduction_summary.md,Historical 62-paper reproduction summary,Previous-revision counts and limitations; not the current 68-paper results
 data/20_institution_audit_Figure_7_62.csv,Historical 62-paper institutional audit,Previous-revision 13-institution output; current Figure 7 shows 16 institutions from the 68-paper corpus
 generated/institution_counts_figure7_62.csv,Historical 62-paper Figure 7 institution counts,Previous-revision output; not used for the current 68-paper Figure 7
@@ -59,3 +59,4 @@ figures/Figure_10_subject_category_cooccurrence_68.svg,Current Figure 10 vector 
 data/Figure_9_threshold2_nodes.csv,Figure 9 displayed author nodes,27 authors with at least two publications
 data/Figure_9_threshold2_edges.csv,Figure 9 displayed co-authorship links,53 links among the 27 retained authors
 scripts/reproduce_figure_9.py,Figure 9 threshold and vector-export regeneration script,Filters the complete source network and regenerates the 27-node/53-link audit and SVG
+data/21_classification_crosswalk_62.csv,Historical 62-paper classification crosswalk,Previous-revision mapping; not the current 68-paper Tables 5–7 input
